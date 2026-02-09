@@ -1,0 +1,6 @@
+cl\duoc\cloudnative\consumer\messaging\EventListener.class
+cl\duoc\cloudnative\consumer\web\EventsController.class
+cl\duoc\cloudnative\consumer\CloudnativeConsumerApplication.class
+cl\duoc\cloudnative\consumer\config\RabbitConfig.class
+cl\duoc\cloudnative\consumer\messaging\EventStore.class
+cl\duoc\cloudnative\consumer\api\ConsumerController.class
